@@ -1,4 +1,4 @@
-<img src="portfolio-cover.svg" width="100%" alt="Imran · imranxwe2 — two penguins overlooking an Antarctic sunset">
+<img src="profile-banner.png" width="100%" alt="A silver-haired traveler with a bag on a windswept hill, in monochrome">
 
 # Hi, I’m Imran
 
